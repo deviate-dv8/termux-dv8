@@ -5,7 +5,7 @@ echo "Installing proot-distro"
 pkg install proot-distro
 
 echo "Install debian"
-proot-distro install degian
+proot-distro install debian
 
 curl -sS https://webi.sh/nerdfont | sh; \
 source ~/.config/envman/PATH.env
